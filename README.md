@@ -1,1 +1,1 @@
-# my-first-n8n-automation-workflow
+# My-First-n8n-Automation-Workflow

@@ -9,5 +9,8 @@ A scheduled trigger is used to start the automation up every morning by 6am. The
 - Scheduled Trigger
 - Openweather App
 - Telegram
-- Gmail 
+- Gmail
+
+# Work Status
+Completed.
 

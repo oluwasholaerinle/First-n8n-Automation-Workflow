@@ -1,5 +1,5 @@
 # My-First-n8n-Automation-Workflow
-# About tge Workflow
+# About the Workflow
 This workflow was built using n8n, I was able to complete the Weather automation request.
 
 # How it Works
